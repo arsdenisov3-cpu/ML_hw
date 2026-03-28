@@ -1,0 +1,29 @@
+{
+  "data_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "predictions": [
+    {
+      "class_id": 1,
+      "class_name": "tumour",
+      "confidence": 0.894,
+      "diagnosis": "tumour"
+    },
+    {
+      "class_id": 0,
+      "class_name": "no_tumour",
+      "confidence": 0.106,
+      "diagnosis": "no_tumour"
+    }
+  ],
+  "top_prediction": {
+    "class_id": 1,
+    "class_name": "tumour",
+    "confidence": 0.894,
+    "diagnosis": "tumour"
+  },
+  "processed_at": 1734210123.456,
+  "classification_summary": {
+    "result": "TUMOUR_DETECTED",
+    "confidence_level": "HIGH",
+    "risk_category": "REQUIRES_ATTENTION"
+  }
+}
